@@ -1,0 +1,78 @@
+
+p {
+  font-size: 18px;
+  color: #333;
+}
+
+p {
+  font-size: 18px;
+  color: #333;
+}
+
+.note {
+  background: yellow;
+}
+
+p {
+  font-size: 18px;
+  color: #333;
+}
+
+
+.x {
+  color: blue;
+}
+
+
+#winner {
+  color: orange;
+}
+
+/
+
+#winner.x {
+  color: red;
+}
+
+
+
+body {
+  color: #4b2e83;
+
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+button {
+
+  color: burlywood;
+  background-color: #0077cc;
+  font-family: inherit;
+}
+
+
+.square {
+  width: 60px;
+  height: 60px;
+  display: inline-block;
+  margin: 5px;
+}
+
+
+.square.named {
+  background: blue;
+}
+.square.hex {
+  background: #ff0000;
+}
+.square.rgb {
+  p background: rgb(255,0,0);
+}
+.square.rgba {
+  background: rgba(255,255,0,0.7);
+}
+.square.hsl {
+  background: hsl(200,100%,50%);
+}
+.square.hsla {
+  background: hsla(120,100%,50%,0.5);
+}
